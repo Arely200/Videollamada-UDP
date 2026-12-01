@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+*.jpg
+python
+ventana_dashboard_respaldo.py
